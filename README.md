@@ -37,6 +37,6 @@ I'm **Achraf Ghani**, a **Software & Web Developer** at **YouCode** (Morocco), p
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=achrafghnai&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=achrafghnai&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=achrafghani&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=achrafghani&layout=compact&theme=tokyonight&hide_border=true"/>
 </div>
