@@ -3,8 +3,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58AEFF&center=true&vCenter=true&width=600&height=70&lines=Hi+%F0%9F%91%8B+I'm+Achraf+Ghani;Software+%26+Web+Developer;HTML+%7C+CSS+%7C+JS+%7C+PHP+%7C+Java+%7C+SQL;Always+building+%26+learning)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/achraf-ghani-715a16283/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/achrafghani
-)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/achrafghani)
 
 ![Profile views](https://komarev.com/ghpvc/?username=achrafghani&label=Profile%20views&color=0e75b6&style=flat)
 
